@@ -22,6 +22,8 @@ import pandas as pd
 logging.basicConfig()
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
+# [EPN] Silenciar el aviso de bitsandbytes que se repite en cada paso de la generacion (es inofensivo)
+logging.getLogger("bitsandbytes").setLevel(logging.ERROR)
 
 
 def set_seed(seed):
