@@ -214,6 +214,10 @@ class EEGModelForCausalLM(PreTrainedModel):
         return cls(eeg_encoder=eeg_encoder, llm=llm, config=config, use_lora=use_lora)
 
     def prepare_inputs(self, input_ids1, input_ids2, mm_emb, type="train"):
+        # [EPN] Mover los ids al mismo dispositivo que la capa de embeddings (en inferencia llegan en CPU)
+        dispositivo = self.llm.get_input_embeddings().weight.device
+        input_ids1 = input_ids1.to(dispositivo)
+        input_ids2 = input_ids2.to(dispositivo)
         batch_size, max_length = input_ids1.shape
         hidden_dim = mm_emb.shape[-1]
         mm_seq_len = mm_emb.shape[1]
