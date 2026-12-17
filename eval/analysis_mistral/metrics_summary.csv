@@ -1,0 +1,2 @@
+Archivo,Total Ejemplos,Total Clases,Aciertos Objeto,Errores Objeto,Accuracy Objeto,Precision Macro,Recall Macro,F1 Macro,Precision Weighted,Recall Weighted,F1 Weighted,Mean BLEU Score,SD BLEU Score,Mean BLEU Unigram Score,SD BLEU Unigram Score,Mean ROUGE-1,SD ROUGE-1,Mean ROUGE-2,SD ROUGE-2,Mean ROUGE-l,SD ROUGE-l,Mean Meteor Score,SD Meteor Score
+mistral_results.csv,1987,40,1074,913,0.5405,0.5488,0.5461,0.5312,0.5712,0.5405,0.5414,0.064,0.088,0.266,0.15,0.31,0.153,0.093,0.124,0.28,0.146,0.272,0.17
