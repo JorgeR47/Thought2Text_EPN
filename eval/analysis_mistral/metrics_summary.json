@@ -1,0 +1,120 @@
+{
+  "archivo": "C:\\Users\\feral\\Documents\\EPN\\Thought2Text\\eval\\mistral_results.csv",
+  "baseline_comparado": "Mistral-7B-v0.3_ALL",
+  "clasificacion_etapa1": {
+    "Total Ejemplos": 1987,
+    "Total Clases": 40,
+    "Aciertos Objeto": 1074,
+    "Errores Objeto": 913,
+    "Accuracy Objeto": 0.5405,
+    "Precision Macro": 0.5488,
+    "Recall Macro": 0.5461,
+    "F1 Macro": 0.5312,
+    "Precision Weighted": 0.5712,
+    "Recall Weighted": 0.5405,
+    "F1 Weighted": 0.5414
+  },
+  "nlg_global": {
+    "Mean BLEU Score": 0.064,
+    "SD BLEU Score": 0.088,
+    "Mean BLEU Unigram Score": 0.266,
+    "SD BLEU Unigram Score": 0.15,
+    "Mean ROUGE-1": 0.31,
+    "SD ROUGE-1": 0.153,
+    "Mean ROUGE-2": 0.093,
+    "SD ROUGE-2": 0.124,
+    "Mean ROUGE-l": 0.28,
+    "SD ROUGE-l": 0.146,
+    "Mean Meteor Score": 0.272,
+    "SD Meteor Score": 0.17
+  },
+  "nlg_objeto_correcto": {
+    "Mean BLEU Score": 0.091,
+    "SD BLEU Score": 0.111,
+    "Mean BLEU Unigram Score": 0.32,
+    "SD BLEU Unigram Score": 0.162,
+    "Mean ROUGE-1": 0.374,
+    "SD ROUGE-1": 0.158,
+    "Mean ROUGE-2": 0.14,
+    "SD ROUGE-2": 0.146,
+    "Mean ROUGE-l": 0.34,
+    "SD ROUGE-l": 0.158,
+    "Mean Meteor Score": 0.349,
+    "SD Meteor Score": 0.186
+  },
+  "nlg_objeto_incorrecto": {
+    "Mean BLEU Score": 0.032,
+    "SD BLEU Score": 0.02,
+    "Mean BLEU Unigram Score": 0.203,
+    "SD BLEU Unigram Score": 0.103,
+    "Mean ROUGE-1": 0.235,
+    "SD ROUGE-1": 0.103,
+    "Mean ROUGE-2": 0.039,
+    "SD ROUGE-2": 0.055,
+    "Mean ROUGE-l": 0.21,
+    "SD ROUGE-l": 0.09,
+    "Mean Meteor Score": 0.183,
+    "SD Meteor Score": 0.084
+  },
+  "baseline_paper": {
+    "Mean BLEU Score": 0.061,
+    "Mean BLEU Unigram Score": 0.26,
+    "Mean ROUGE-1": 0.306,
+    "Mean ROUGE-2": 0.088,
+    "Mean ROUGE-l": 0.28,
+    "Mean Meteor Score": 0.262,
+    "Mean BERTScore": 0.893
+  },
+  "top_10_confusiones": [
+    {
+      "esperado": "flower",
+      "predicho": "mushroom",
+      "errores": 25
+    },
+    {
+      "esperado": "elephant",
+      "predicho": "panda or pandas",
+      "errores": 22
+    },
+    {
+      "esperado": "airplane",
+      "predicho": "clownfish or fish",
+      "errores": 18
+    },
+    {
+      "esperado": "computer",
+      "predicho": "car",
+      "errores": 18
+    },
+    {
+      "esperado": "pumpkin",
+      "predicho": "handbag",
+      "errores": 16
+    },
+    {
+      "esperado": "horse",
+      "predicho": "monkey",
+      "errores": 16
+    },
+    {
+      "esperado": "elephant",
+      "predicho": "monkey",
+      "errores": 16
+    },
+    {
+      "esperado": "bicycle",
+      "predicho": "gloves",
+      "errores": 15
+    },
+    {
+      "esperado": "train",
+      "predicho": "guitar",
+      "errores": 14
+    },
+    {
+      "esperado": "watch or watches",
+      "predicho": "guitar",
+      "errores": 13
+    }
+  ]
+}
